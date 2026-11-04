@@ -1,4 +1,9 @@
-
+## 🔮 Roadmap & Open Contributions
+We are looking for open-source contributors to help scale this project! Current priorities include:
+* **Long-term Context Retention:** Implementing a robust sliding window memory system or vector embedding database to prevent history drop-off.
+* **Anti-Hallucination Guardrails:** Designing better prompt constraints or structured outputs to prevent false positive emotional classifications.
+* **Mock Dataset:** Creating a clean, anonymized dataset of text logs for unit testing agent responses.
+ 
 💔 Girlfriend Emotion‑Tracker
 Ever wish you could figure out why she’s mad this time? This tool helps you analyze your chat history to detect emotional patterns, explain her feelings, and gradually adapt to your unique relationship dynamic.
 
